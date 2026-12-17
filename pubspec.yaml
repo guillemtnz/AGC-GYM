@@ -37,6 +37,10 @@ dependencies:
   gym_components:
     path: packages/gym_components
 
+  # Informes PDF (UT5)
+  pdf: ^3.13.1
+  printing: ^5.15.1
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -47,3 +51,4 @@ flutter:
   generate: true
   assets:
     - assets/images/
+    - assets/fonts/   # Roboto-Regular.ttf y Roboto-Bold.ttf (tildes, eñes y €)
